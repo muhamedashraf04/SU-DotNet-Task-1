@@ -1,0 +1,6 @@
+@SUTask_HostAddress = http://localhost:5195
+
+GET {{SUTask_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
